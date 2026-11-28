@@ -1,4 +1,6 @@
-# Sumspace
+# react-addition-pythonAPI
+
+## Sumspace
 
 A React calculator that sends addition and division requests to a FastAPI backend.
 
